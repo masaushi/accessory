@@ -4,7 +4,7 @@ go 1.26.0
 
 require (
 	github.com/bradleyjkemp/cupaloy/v2 v2.8.0
-	github.com/spf13/afero v1.15.0
+	github.com/spf13/afero v1.16.0
 	golang.org/x/text v0.44.0
 	golang.org/x/tools v0.53.0
 )
